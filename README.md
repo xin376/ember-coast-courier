@@ -1,3 +1,7 @@
+[![make.fun best flight game](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![make.fun rank](https://make.fun/badge/best-flight-game-20261219-1200/xin376/ember-coast-courier/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![make.fun reward](https://make.fun/badge/best-flight-game-20261219-1200/xin376/ember-coast-courier/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+
 # Ember Coast Courier
 
 An original sunset flight game in one static HTML file — no libraries, no
